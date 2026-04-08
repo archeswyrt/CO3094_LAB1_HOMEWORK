@@ -1,0 +1,63 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "WebDownloadSocket",
+            "request": "launch",
+            "mainClass": "Exercise1.WebDownloadSocket",
+            "projectName": "Chat Application_885c336d"
+        },
+        {
+            "type": "java",
+            "name": "PrintInetAddress",
+            "request": "launch",
+            "mainClass": "Exercise1.PrintInetAddress",
+            "projectName": "Chat Application_885c336d"
+        },
+        {
+            "type": "java",
+            "name": "Client",
+            "request": "launch",
+            "mainClass": "Exercise2.Client",
+            "projectName": "Chat Application_885c336d"
+        },
+        {
+            "type": "java",
+            "name": "Server",
+            "request": "launch",
+            "mainClass": "Exercise2.Server",
+            "projectName": "Chat Application_885c336d"
+        },
+        {
+            "type": "java",
+            "name": "ChatClientUI",
+            "request": "launch",
+            "mainClass": "Exercise2.ChatClientUI",
+            "projectName": "Chat Application_885c336d"
+        },
+        {
+            "type": "java",
+            "name": "MultithreadServer",
+            "request": "launch",
+            "mainClass": "Exercise3.MultithreadServer",
+            "projectName": "Chat Application_885c336d"
+        },
+        {
+            "type": "java",
+            "name": "MultithreadClient",
+            "request": "launch",
+            "mainClass": "Exercise3.MultithreadClient",
+            "projectName": "Chat Application_885c336d"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        }
+    ]
+}
